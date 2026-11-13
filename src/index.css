@@ -1,0 +1,104 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    overflow-x: hidden;
+    min-height: 100vh;
+    font-weight: 300;
+    letter-spacing: 0.015em;
+  }
+
+  /* Make italic text elegant, refined, and thinner */
+  em, i, .italic {
+    font-style: italic;
+    font-weight: 300;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    letter-spacing: 0.04em;
+  }
+
+  h1.italic, h2.italic, h3.italic, h4.italic {
+    font-weight: 400;
+  }
+
+  ::selection {
+    background-color: #d2bab0;
+    color: #2c1810;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #fdf9f3;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #d2bab0;
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #bfa094;
+  }
+}
+
+@layer components {
+  /* Subtle, ultra-clean Old Money Glassmorphism */
+  .glass-dock {
+    background: rgba(30, 18, 14, 0.72);
+    backdrop-filter: blur(20px) saturate(180%);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 0 20px 40px -15px rgba(20, 10, 8, 0.5), inset 0 1px 1px 0 rgba(255, 255, 255, 0.15);
+  }
+
+  .glass-card {
+    background: rgba(255, 253, 249, 0.75);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(224, 213, 195, 0.65);
+    box-shadow: 0 10px 30px -10px rgba(67, 48, 43, 0.06);
+  }
+
+  .glass-nav {
+    background: rgba(253, 249, 243, 0.82);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1px solid rgba(224, 213, 195, 0.5);
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .line-clamp-3 {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+}
